@@ -1,0 +1,5 @@
+.venv/
+.venv311_check/
+__pycache__/
+*.pyc
+focus_monitor.db
